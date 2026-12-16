@@ -1,4 +1,4 @@
-## Olá,me chamo Victor,sou estudante de Análise e desenvolvimento de sistemas!👋
+## Olá, me chamo Victor, sou estudante de Análise e desenvolvimento de sistemas!👋
 
 ## 🧑🏽‍💻 Um pouquinho sobre mim:
 <div>
